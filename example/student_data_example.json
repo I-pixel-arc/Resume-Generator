@@ -1,0 +1,44 @@
+{
+  "name": "John Doe",
+  "links": {
+    "github": "https://github.com/johndoe",
+    "github_username": "johndoe",
+    "linkedin": "https://linkedin.com/in/johndoe",
+    "linkedin_username": "johndoe",
+    "website": "https://johndoe.dev",
+    "website_name": "johndoe.dev",
+    "email": "john@example.com",
+    "phone": "+1 555 123 4567"
+  },
+  "summary": "CS student interested in systems, ML and backend engineering.",
+  "experience": [
+    {
+      "position": "Intern",
+      "company": "TechCorp",
+      "period": "Jun 2024 - Aug 2024",
+      "bullets": [
+        "Worked on a microservice handling 10k+ daily requests.",
+        "Improved test coverage from 60% to 85%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Course Portal",
+      "link": "https://github.com/johndoe/course-portal",
+      "description": "A web app for managing course notes and schedules."
+    }
+  ],
+  "education": [
+    {
+      "period": "2022 - Present",
+      "degree": "B.Tech in Computer Science",
+      "school": "Some University",
+      "extra": "CGPA: 9.2/10.0"
+    }
+  ],
+  "skills": {
+    "Programming": ["Python", "C++", "JavaScript"],
+    "Tools": ["Git", "Docker", "Linux"]
+  }
+}
